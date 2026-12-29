@@ -20,7 +20,6 @@ I'm a **Senior AI Engineer with 4+ years of experience** designing and shipping 
 - 🔭 **Currently working on:** GenAI systems and LLM-powered applications
 - 🌱 **Currently exploring:** Agent interoperability (MCP, A2A), LLM observability, and GraphRAG
 - 💬 **Ask me about:** GenAI, Agentic Systems, LangGraph, RAG, Model Evaluation, Machine Learning, Deep Learning
-- ⚡ **Fun fact:** I thrive on architecting neural networks and fine-tuning them until they *just work*
  
 ---
  
@@ -28,98 +27,38 @@ I'm a **Senior AI Engineer with 4+ years of experience** designing and shipping 
  
 | Area | What I Do |
 |---|---|
-| **Agentic AI Systems** | Design autonomous, multi-agent workflows using LangGraph, CrewAI, and custom orchestration for real-world task automation |
-| **RAG Pipelines** | Build production-grade retrieval-augmented generation systems with vector databases, hybrid search, and re-ranking |
-| **Model & LLM Evaluation** | Evaluate models, RAG pipelines, and agents on retrieval quality, answer faithfulness, and task success |
-| **LLM Fine-Tuning** | Adapt open-source and proprietary LLMs for domain-specific performance and cost efficiency |
-| **MLOps & AIOps** | Ship end-to-end pipelines with CI/CD, monitoring, and scalable deployment on AWS/GCP/Azure |
-| **Deep Learning** | Architect and train neural networks for NLP and applied ML use cases |
+| **Agentic AI Systems** | Stateful multi-agent graphs in LangGraph and CrewAI: planner/worker routing, tool calling over MCP, persistent state with checkpointing, retries, and human-in-the-loop approval |
+| **RAG Pipelines** | End-to-end retrieval: semantic chunking, embedding and indexing, hybrid search (BM25 + dense vectors) with rank fusion, cross-encoder re-ranking, metadata filtering, and source-grounded generation |
+| **Model & LLM Evaluation** | Offline and regression evals with Ragas and LangSmith: context precision and recall, faithfulness, answer relevancy, LLM-as-judge scoring, and trace-level analysis of agent runs |
+| **LLM Fine-Tuning** | LoRA/QLoRA adapters with PEFT and TRL: instruction dataset curation, SFT and DPO, quantization, and low-latency serving on vLLM with continuous batching |
+| **MLOps & AIOps** | Containerized FastAPI inference services on Docker and Kubernetes, CI/CD with GitHub Actions, experiment tracking and model registry in MLflow, and data and concept drift monitoring on AWS/GCP/Azure |
+| **Deep Learning** | Transformer and neural network training in PyTorch and TensorFlow for NLP: transfer learning, mixed-precision training, hyperparameter tuning, and error analysis |
  
 ---
  
 ### 🛠️ Tech Stack
  
-**Agents & LLM Apps**
- 
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
-![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langgraph&logoColor=white)
-![MCP](https://img.shields.io/badge/MCP-2E9EF7?style=flat-square&logo=modelcontextprotocol&logoColor=white)
-![CrewAI](https://img.shields.io/badge/CrewAI-6E56CF?style=flat-square&logo=crewai&logoColor=white)
-![LlamaIndex](https://img.shields.io/badge/LlamaIndex-000000?style=flat-square)
-![DSPy](https://img.shields.io/badge/DSPy-FF6B6B?style=flat-square)
-![OpenAI API](https://img.shields.io/badge/OpenAI%20API-412991?style=flat-square)
-![NeMo Guardrails](https://img.shields.io/badge/NeMo%20Guardrails-76B900?style=flat-square&logo=nvidia&logoColor=white)
- 
-**Models**
- 
-![GPT](https://img.shields.io/badge/GPT-412991?style=flat-square)
-![Claude](https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=claude&logoColor=white)
-![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
-![Llama](https://img.shields.io/badge/Llama-0467DF?style=flat-square&logo=meta&logoColor=white)
-![Qwen](https://img.shields.io/badge/Qwen-615CED?style=flat-square&logo=qwen&logoColor=white)
- 
-**Training, Fine-Tuning & Inference**
- 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
-![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
-![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
-![PEFT / LoRA](https://img.shields.io/badge/PEFT%20%2F%20LoRA-B45309?style=flat-square)
-![TRL](https://img.shields.io/badge/TRL-B45309?style=flat-square)
-![Unsloth](https://img.shields.io/badge/Unsloth-16A34A?style=flat-square)
-![vLLM](https://img.shields.io/badge/vLLM-FF4B4B?style=flat-square&logo=vllm&logoColor=white)
- 
-**Evaluation**
- 
-![Ragas](https://img.shields.io/badge/Ragas-B45309?style=flat-square)
-![LangSmith](https://img.shields.io/badge/LangSmith-1C3C3C?style=flat-square)
-![Langfuse](https://img.shields.io/badge/Langfuse-0A60B5?style=flat-square)
-![LiteLLM](https://img.shields.io/badge/LiteLLM-10B981?style=flat-square)
- 
-**Data & Databases**
- 
-![SQL](https://img.shields.io/badge/SQL-336791?style=flat-square)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
- 
-**Serving, MLOps & Cloud**
- 
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
-![MLflow](https://img.shields.io/badge/MLflow-0194E2?style=flat-square&logo=mlflow&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square)
-![Amazon Bedrock](https://img.shields.io/badge/Amazon%20Bedrock-232F3E?style=flat-square)
-![GCP](https://img.shields.io/badge/GCP-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
-![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat-square)
- 
-**AI Coding Tools**
- 
-![Claude Code](https://img.shields.io/badge/Claude%20Code-D97757?style=flat-square&logo=claudecode&logoColor=white)
-![Codex](https://img.shields.io/badge/Codex-412991?style=flat-square)
+| Category | Tools |
+|---|---|
+| **Languages & Data** | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-336791?style=flat-square) ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white) |
+| **LLMs & Model Access** | ![GPT](https://img.shields.io/badge/GPT-412991?style=flat-square) ![Claude](https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=claude&logoColor=white) ![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white) ![Llama](https://img.shields.io/badge/Llama-0467DF?style=flat-square&logo=meta&logoColor=white) ![Qwen](https://img.shields.io/badge/Qwen-615CED?style=flat-square&logo=qwen&logoColor=white) ![OpenAI API](https://img.shields.io/badge/OpenAI%20API-412991?style=flat-square) ![LiteLLM](https://img.shields.io/badge/LiteLLM-10B981?style=flat-square) |
+| **Agents & Orchestration** | ![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langgraph&logoColor=white) ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white) ![CrewAI](https://img.shields.io/badge/CrewAI-6E56CF?style=flat-square&logo=crewai&logoColor=white) ![LlamaIndex](https://img.shields.io/badge/LlamaIndex-000000?style=flat-square) ![DSPy](https://img.shields.io/badge/DSPy-FF6B6B?style=flat-square) ![MCP](https://img.shields.io/badge/MCP-2E9EF7?style=flat-square&logo=modelcontextprotocol&logoColor=white) |
+| **Evaluation & Guardrails** | ![Ragas](https://img.shields.io/badge/Ragas-B45309?style=flat-square) ![LangSmith](https://img.shields.io/badge/LangSmith-1C3C3C?style=flat-square) ![Langfuse](https://img.shields.io/badge/Langfuse-0A60B5?style=flat-square) ![NeMo Guardrails](https://img.shields.io/badge/NeMo%20Guardrails-76B900?style=flat-square&logo=nvidia&logoColor=white) |
+| **Machine & Deep Learning** | ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white) ![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white) ![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black) |
+| **Fine-Tuning & Inference** | ![PEFT / LoRA](https://img.shields.io/badge/PEFT%20%2F%20LoRA-B45309?style=flat-square) ![TRL](https://img.shields.io/badge/TRL-B45309?style=flat-square) ![Unsloth](https://img.shields.io/badge/Unsloth-16A34A?style=flat-square) ![vLLM](https://img.shields.io/badge/vLLM-FF4B4B?style=flat-square&logo=vllm&logoColor=white) |
+| **MLOps & Deployment** | ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white) ![MLflow](https://img.shields.io/badge/MLflow-0194E2?style=flat-square&logo=mlflow&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white) |
+| **Cloud** | ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square) ![Amazon Bedrock](https://img.shields.io/badge/Amazon%20Bedrock-232F3E?style=flat-square) ![GCP](https://img.shields.io/badge/GCP-4285F4?style=flat-square&logo=googlecloud&logoColor=white) ![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat-square) |
+| **AI Coding Tools** | ![Claude Code](https://img.shields.io/badge/Claude%20Code-D97757?style=flat-square&logo=claudecode&logoColor=white) ![Codex](https://img.shields.io/badge/Codex-412991?style=flat-square) |
  
 ---
  
 ### 🌱 Exploring Now
  
-**Agent SDKs & Protocols**
- 
-![A2A Protocol](https://img.shields.io/badge/A2A%20Protocol-34A853?style=flat-square)
-![Claude Agent SDK](https://img.shields.io/badge/Claude%20Agent%20SDK-D97757?style=flat-square&logo=claude&logoColor=white)
-![OpenAI Agents SDK](https://img.shields.io/badge/OpenAI%20Agents%20SDK-412991?style=flat-square)
-![Microsoft Agent Framework](https://img.shields.io/badge/Microsoft%20Agent%20Framework-0078D4?style=flat-square)
-![Pydantic AI](https://img.shields.io/badge/Pydantic%20AI-E92063?style=flat-square&logo=pydantic&logoColor=white)
- 
-**Retrieval & Memory**
- 
-![Pinecone](https://img.shields.io/badge/Pinecone-1B17F5?style=flat-square)
-![Qdrant](https://img.shields.io/badge/Qdrant-DC244C?style=flat-square&logo=qdrant&logoColor=white)
-![pgvector](https://img.shields.io/badge/pgvector-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Neo4j GraphRAG](https://img.shields.io/badge/Neo4j%20GraphRAG-4581C3?style=flat-square&logo=neo4j&logoColor=white)
-![Mem0](https://img.shields.io/badge/Mem0-5B4BDB?style=flat-square)
+| Category | Tools |
+|---|---|
+| **Agent SDKs & Protocols** | ![A2A Protocol](https://img.shields.io/badge/A2A%20Protocol-34A853?style=flat-square) ![Claude Agent SDK](https://img.shields.io/badge/Claude%20Agent%20SDK-D97757?style=flat-square&logo=claude&logoColor=white) ![OpenAI Agents SDK](https://img.shields.io/badge/OpenAI%20Agents%20SDK-412991?style=flat-square) ![Microsoft Agent Framework](https://img.shields.io/badge/Microsoft%20Agent%20Framework-0078D4?style=flat-square) ![Pydantic AI](https://img.shields.io/badge/Pydantic%20AI-E92063?style=flat-square&logo=pydantic&logoColor=white) |
+| **Vector Databases** | ![Pinecone](https://img.shields.io/badge/Pinecone-1B17F5?style=flat-square) ![Qdrant](https://img.shields.io/badge/Qdrant-DC244C?style=flat-square&logo=qdrant&logoColor=white) ![pgvector](https://img.shields.io/badge/pgvector-4169E1?style=flat-square&logo=postgresql&logoColor=white) |
+| **Knowledge Graphs & Memory** | ![Neo4j GraphRAG](https://img.shields.io/badge/Neo4j%20GraphRAG-4581C3?style=flat-square&logo=neo4j&logoColor=white) ![Mem0](https://img.shields.io/badge/Mem0-5B4BDB?style=flat-square) |
  
 ---
  
