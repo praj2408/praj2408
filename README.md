@@ -56,7 +56,7 @@ I'm a **Senior AI Engineer with 4+ years of experience** designing and shipping 
  
 | Category | Tools |
 |---|---|
-| **Agent SDKs & Protocols** | ![A2A Protocol](https://img.shields.io/badge/A2A%20Protocol-34A853?style=flat-square) ![Claude Agent SDK](https://img.shields.io/badge/Claude%20Agent%20SDK-D97757?style=flat-square&logo=claude&logoColor=white) ![OpenAI Agents SDK](https://img.shields.io/badge/OpenAI%20Agents%20SDK-412991?style=flat-square) ![Microsoft Agent Framework](https://img.shields.io/badge/Microsoft%20Agent%20Framework-0078D4?style=flat-square) ![Pydantic AI](https://img.shields.io/badge/Pydantic%20AI-E92063?style=flat-square&logo=pydantic&logoColor=white) |
+| **Agent SDKs & Protocols** | ![A2A Protocol](https://img.shields.io/badge/A2A%20Protocol-34A853?style=flat-square) ![Claude Agent SDK](https://img.shields.io/badge/Claude%20Agent%20SDK-D97757?style=flat-square&logo=claude&logoColor=white) ![OpenAI Agents SDK](https://img.shields.io/badge/OpenAI%20Agents%20SDK-412991?style=flat-square) ![Pydantic AI](https://img.shields.io/badge/Pydantic%20AI-E92063?style=flat-square&logo=pydantic&logoColor=white) |
 | **Vector Databases** | ![Pinecone](https://img.shields.io/badge/Pinecone-1B17F5?style=flat-square) ![Qdrant](https://img.shields.io/badge/Qdrant-DC244C?style=flat-square&logo=qdrant&logoColor=white) ![pgvector](https://img.shields.io/badge/pgvector-4169E1?style=flat-square&logo=postgresql&logoColor=white) |
 | **Knowledge Graphs & Memory** | ![Neo4j GraphRAG](https://img.shields.io/badge/Neo4j%20GraphRAG-4581C3?style=flat-square&logo=neo4j&logoColor=white) ![Mem0](https://img.shields.io/badge/Mem0-5B4BDB?style=flat-square) |
  
